@@ -53,7 +53,7 @@ The unique Device ID = Smart device unqiue ID + Authenticator ID
 
 A method to ensure the truthiness and correctness of a information. A legal digital signature ensures the receivers with 3 information:
 
-1. The [digital signature](#Digital Signature)-ed information was created by the sender truly.
+1. The [digital signature](#digital-signature)-ed information was created by the sender truly.
 2. The sender can't deny the sending of the information to the receiver.
 3. The information is not modified in the middle of transmission from the sender to the receiver.
 
@@ -62,7 +62,7 @@ A method to ensure the truthiness and correctness of a information. A legal digi
 
 ## Fingerprint ID
 
-是指指纹模板唯一标识。在一台设备上的指纹ID需保证唯一性，删除后再重新录入不会产生重复的ID，且不同用户之间的指纹ID也是不重复的。本方案中指纹ID由指纹服务提供，即指纹服务将指纹传感器采集到的指纹与存储的指纹模板信息比对后，得到指纹模板ID。
+The unique ID for the fingerprint in a device. Even remove and enroll the fingerprint will not have the same fignerprint ID. The fingerprint ID is the result of the process of fingerprint matching from the verifying fingerprint and stored fingerprint templates. If matched, then return the fingerprint template ID.
 
 ## False Rejection Rates
 ### FRR
