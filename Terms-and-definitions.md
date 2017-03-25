@@ -32,14 +32,14 @@ CDF is Microsoft companion device framework. i4R module support CDF with the beh
 
 ## Crypto
 
-A complete cryptostm provide the 4 
+A complete Cryptosystem provide the 4 assurance.
 
-1. Secrecy: to avoid illegal receiver to get the information.
+* Secrecy: to avoid illegal receiver to get the information.
 
-2. Authenticity: Ensure the legal of the information sender, that is, ensure the information is sent by the sender, not fake, or re-send of old information.
+* Authenticity: Ensure the legal of the information sender, that is, ensure the information is sent by the sender, not fake, or re-send of old information.
 
-3. Integrity: Ensure the information is not modified intentionally or no
-4. Non-repudiation: After sent the information, the sender can't deny the send of the information.
+* Integrity: Ensure the information is not modified intentionally or no
+* Non-repudiation: After sent the information, the sender can't deny the send of the information.
 
 
 ## Devices
