@@ -70,12 +70,12 @@ The unique ID for the fingerprint in a device. Even remove and enroll the finger
 ## Fingerprint sensor
 ### FS
 
-Capacity or optical IC or CMOS sensor to provide way for capture raw fingerprint materials. 
+Capacity or optical IC or CMOS sensor to provide ways for capture raw fingerprint materials. 
 
 ## Fingerprint template
 ### FT
 
-Fingerprint template is a encrypted, non-reverse-able and non-associative instance of the fingerprint raw materials. When the fingerprint enrolled, a fingerprint template and fingerprint ID are created where [fingerprint ID](#fingerprint-id) is unique.
+Fingerprint template is a encrypted, non-reverse-able and non-associative instance of the fingerprint raw materials. When a fingerprint enrolled, a fingerprint template and a unique [fingerprint ID](#fingerprint-id) are created.
 
 ## Identification service
 
