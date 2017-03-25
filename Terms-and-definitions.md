@@ -51,7 +51,7 @@ A complete Cryptosystem provide the 4 assurance.
 
 * Authenticity: Ensure the legal of the information sender, that is, ensure the information is sent by the sender, not fake, or re-send of old information.
 
-* Integrity: Ensure the information is not modified intentionally or no
+* Integrity: Ensure the information is not modified intentionally or not
 * Non-repudiation: After sent the information, the sender can't deny the send of the information.
 
 
