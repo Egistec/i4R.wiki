@@ -51,7 +51,11 @@ The unique Device ID = Smart device unqiue ID + Authenticator ID
 
 ## Digital Signature
 
-数字签名是一种用于验证数字信息或文档真实性和正确性的数学机制。一个合法的数字签名使得接收者可以确知三方面信息，一、被签名消息是由某特定发送者创建的；二、该发送者无法否认创建过该消息；三、该信息在传输过程中未被第三方篡改过。
+A method to ensure the truthiness and correctness of a information. A legal digital signature ensures the receivers with 3 information:
+
+1. The [digital signature](#Digital Signature)-ed information was created by the sender truly.
+2. The sender can't deny the sending of the information to the receiver.
+3. The information is not modified in the middle of transmission from the sender to the receiver.
 
 ## False Acceptance Rate
 ### FAR
