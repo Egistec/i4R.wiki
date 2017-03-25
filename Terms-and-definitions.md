@@ -40,7 +40,7 @@ CDF is Microsoft companion device framework. i4R module support CDF with the beh
 
 ## Devices
 
-设备为带有指纹传感器的智能设备，包括手机、笔记本、平板电脑等，可通过互联网与后台连接。
+Smart devices with internet connection and fingerprint authenticator like smart phones, notebooks, tablets or embedded devices.
 
 ## Device ID
 
@@ -93,16 +93,12 @@ Fingerprint template is a encrypted, non-reverse-able and non-associative instan
 
 ## Public key encryption
 
-also called asymmetric encryption, 是一种利用不同密钥进行加密解密的方法，该方法涉及到一对密钥，一个称为公开密钥（Public Key，简称公钥），另一个称为私有密钥（Private Key，简称私钥），使用公钥加密的密文可使用私钥进行解密，反之亦然。公钥可以被所有人获知，然而私钥只有生成密钥的个人或机构知道。公私钥加密常被用于数字签名、数字证书、身份认证等领域。
+also called asymmetric encryption, a method to encrypt and decrypt with different paired key, one is public key, another is private key. The information encrypted with public key can be decrypted with private key. The public key can be public known and private key is private stored. Public key encryption is commonly used as digital signature, digital certificate, and  identification. 
 
-加密金鑰可以公開。
-
-*  可以達到不可否認性。
-
-*  金鑰分配及管理方便。
-
-– 公開金鑰系統的缺點：
-*  就是加/解密的速度緩慢。以最常用的公開金鑰密碼系統之一的 RSA 與秘密金鑰密碼系統之一的 DES 相比較，二者的運作速度相差將近一千倍。 
+The advantages of the public key is
+* Easy public key distribution and management.
+* Provide non-repudiation 
+The disadvantages of the public key encryption is slow speed performance. Taking RSA and DES as an example, RSA and DES have one thousand times performance gap.
 
 Several approaches for public key encryption:
 * Diffie and Hellman (DH) Public-key Cryptosystem
