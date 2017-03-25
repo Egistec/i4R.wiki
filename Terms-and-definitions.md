@@ -111,7 +111,7 @@ Several approaches for public key encryption:
 See more in [wiki](https://en.wikipedia.org/wiki/Public-key_cryptography)
 
 ## Secret key encryption
-秘密金鑰密碼系統(Secret Key Cryptosystem): 知道加密金鑰 即知道解密金鑰 ，反之亦然。又稱為對稱金鑰密碼系統(Symmetric Key Cryptosystem)，或單一金鑰密碼系統(One-Key Cryptosystem)。 
+The key for encryption is the same key for descryption. Also called as Symmetric Key Cryptosystem or One-Key Cryptosystem.
 
 Several approaches for secrete key encryption: 
 * DES-CBC
