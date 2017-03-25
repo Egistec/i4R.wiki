@@ -16,7 +16,7 @@ i4R KeyCode- ensure unique, integrity
 
 ## CDF
 
-CDF is Microsoft companion device framework. i4R module support CDF with the behavior of providing the CDF Token with the fingerprint verified.
+CDF is [Microsoft companion device framework](https://docs.microsoft.com/zh-tw/windows/uwp/security/companion-device-unlock). i4R module support CDF with the behavior of providing the CDF Token with the fingerprint verified.
 
 ## Certificates
 ### Digital certificates
