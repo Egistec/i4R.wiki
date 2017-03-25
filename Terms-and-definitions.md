@@ -31,7 +31,7 @@ If the signature is valid, and the software examining the certificate trusts the
 In a typical public-key infrastructure (PKI) scheme, the certificate issuer is a [certificate authority](#certificate-authority), usually a company that charges customers to issue certificates for them. By contrast, in a web of trust scheme, individuals sign each other's keys directly, in a format that performs a similar function to a public key certificate.
 
 The format for public key certificates is defined by X.509. Because X.509 is very general, the format is further constrained by profiles defined for certain use cases, such as Public Key Infrastructure (X.509) as defined in RFC 5280.
-See more in (wiki)[https://en.wikipedia.org/wiki/Public_key_certificate]
+See more in [wiki](https://en.wikipedia.org/wiki/Public_key_certificate)
 
 ## Certificate Authority
 ### CA
