@@ -20,12 +20,18 @@ CDF is Microsoft companion device framework. i4R module support CDF with the beh
 
 ## Certificates
 ### Digital certificates
-证书是由证书签证机关（CA）签发的对用户的公钥的认证。证书的内容包括：电子签证机关的信息、公钥用户信息、公钥、权威机构的签字和有效期等等。目前，证书的格式和验证方法普遍遵循X.509国际标准。CA认证将文字转换成不能直接阅读的形式（即密文）的过程称为加密；将密文转换成能够直接阅读的文字（即明文）的过程称为解密。
+
+In cryptography, a public key certificate, also known as a digital certificate or identity certificate, is an electronic document used to prove the ownership of a public key. The certificate includes information about the key, information about the identity of its owner (called the subject), and the digital signature of an entity that has verified the certificate's contents (called the issuer). If the signature is valid, and the software examining the certificate trusts the issuer, then it can use that key to communicate securely with the certificate's subject. In email encryption, code signing, and e-signature systems, a certificate's subject is typically a person or organization. However, in Transport Layer Security (TLS) a certificate's subject is typically a computer or other device, though TLS certificates may identify organizations or individuals in addition to their core role in identifying devices. TLS, sometimes called by its older name Secure Sockets Layer (SSL), is notable for being a part of HTTPS, a protocol for securely browsing the web.
+
+In a typical public-key infrastructure (PKI) scheme, the certificate issuer is a certificate authority (CA), usually a company that charges customers to issue certificates for them. By contrast, in a web of trust scheme, individuals sign each other's keys directly, in a format that performs a similar function to a public key certificate.
+
+The format for public key certificates is defined by X.509. Because X.509 is very general, the format is further constrained by profiles defined for certain use cases, such as Public Key Infrastructure (X.509) as defined in RFC 5280.
+See more in (wiki)[https://en.wikipedia.org/wiki/Public_key_certificate]
 
 ## Certificate Authority
 ### CA
 
-数字证书认证中心（Certificate Authority，CA），是负责发放和管理数字证书的权威机构，并作为受信任的第三方，承担公钥体系中公钥的合法性检验的责任。
+Certificate Authority (CA) is the authority to issue and manage the digital certificates. 
 
 ## CPU Central Processing Unit
 ### CPU
