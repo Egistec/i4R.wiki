@@ -131,11 +131,11 @@ A Secure Element (SE) is a tamper-resistant platform (typically a one chip secur
 
 ## Trust service
 
-Trust service 作为设备安全基础，提供安全认证服务，负责对指纹比对结果等关键数据进行数字签名。 安全服务要求独立进行密钥生成及加解密，安全服务生成的公私钥用于签发安全服务证书并且用于数 字签名。要求在可信环境（如TEE）或者安全环境（如安全芯片）中运行。
+Trust service is an essential of the device security, providing digital signature to the result of the fingerprint matching. The trust service request to execute in trust environment to standalone to create secrete key and encryption/ decryption for digital signature. The trust environment might be [TEE](#TEE) or [SE](#SE).
 
 ## Trust service provider (TSP)
 
-Service provide of [Trust service](#trust-service)
+Service provider of [Trust service](#trust-service)
 
 ## Fingerprint unique ID
 
