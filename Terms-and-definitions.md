@@ -135,9 +135,11 @@ Trust service 作为设备安全基础，提供安全认证服务，负责对指
 
 ## Trust service provider (TSP)
 
+Service provide of [Trust service](#trust-service)
+
 ## Fingerprint unique ID
 
-Fingerprint identification provides the uniqueness of the whole ecosystem. It is a combination of Device ID, Fingerprint ID, and User ID.
+Fingerprint unique ID provides the uniqueness of the whole ecosystem. It is a combination of Device ID, Fingerprint ID, and User ID.
 
 ## U2F
 
