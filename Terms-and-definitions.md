@@ -1,1 +1,156 @@
-Application Processor
+# Terms and definitions
+
+## Application Processor
+### AP
+
+## Authenticator
+
+## Authenticator ID
+
+i4R authenticator module provide authenticator ID to ensure unique and integrity. Authenticator ID = sensor UUID + i4R KeyCode where sensor UUID is burn in in sensor FT stage and i4R KeyCode is burn in to mobule in the module test phase. 
+
+sensor UUID- only ensure unique
+i4R KeyCode- ensure unique, integrity
+
+## Authentication service
+
+## CDF
+
+CDF is Microsoft companion device framework. i4R module support CDF with the behavior of providing the CDF Token with the fingerprint verified.
+
+## Certificates
+### Digital certificates
+证书是由证书签证机关（CA）签发的对用户的公钥的认证。证书的内容包括：电子签证机关的信息、公钥用户信息、公钥、权威机构的签字和有效期等等。目前，证书的格式和验证方法普遍遵循X.509国际标准。CA认证将文字转换成不能直接阅读的形式（即密文）的过程称为加密；将密文转换成能够直接阅读的文字（即明文）的过程称为解密。
+
+## Certificate Authority
+### CA
+
+数字证书认证中心（Certificate Authority，CA），是负责发放和管理数字证书的权威机构，并作为受信任的第三方，承担公钥体系中公钥的合法性检验的责任。
+
+## CPU Central Processing Unit
+### CPU
+
+## Crypto
+
+一個完整的密碼系統亦應提供以下四種功能：
+– 秘密性(Secrecy)：防止非法的接收者求得本文。
+– 鑑定性(Authenticity)：確定資訊來源的合法性，亦即此資訊確實是由發送方所傳送。而非別人偽造，或利用以前的訊息來重送。
+– 完整性(Integrity)：確定資訊沒有被有意或無意的更改，及被部分取代、加入或刪除等。
+– 不可否認性(Non-repudiation)：發送方在事後，不可否認其傳送過之資訊。 
+
+## Devices
+
+设备为带有指纹传感器的智能设备，包括手机、笔记本、平板电脑等，可通过互联网与后台连接。
+
+## Device ID
+
+是对设备信息进行逻辑运算后得到的特征字符串，是用于判断唯一设备的要素，代表该设备的唯一性标识。设备ID应保证准确性和稳定性，在降低冲突的同时尽量降低漂移，可以采取多个标识组合拼接形成设备的唯一性标识的方式。
+
+The unique Device ID = Smart device unqiue ID + Authenticator ID 
+
+
+## Digital Signature
+
+数字签名是一种用于验证数字信息或文档真实性和正确性的数学机制。一个合法的数字签名使得接收者可以确知三方面信息，一、被签名消息是由某特定发送者创建的；二、该发送者无法否认创建过该消息；三、该信息在传输过程中未被第三方篡改过。
+
+## False Acceptance Rate
+### FAR
+
+## Fingerprint ID
+
+是指指纹模板唯一标识。在一台设备上的指纹ID需保证唯一性，删除后再重新录入不会产生重复的ID，且不同用户之间的指纹ID也是不重复的。本方案中指纹ID由指纹服务提供，即指纹服务将指纹传感器采集到的指纹与存储的指纹模板信息比对后，得到指纹模板ID。
+
+## False Rejection Rates
+### FRR
+
+## Fingerprint sensor
+### FS
+
+## Fingerprint template
+### FT
+
+## Identification service
+
+指纹模板是以原始指纹为“母本”，通过某种加密手段，衍生出多个不可逆的、互不关联的指纹“子本”。
+
+## Match on chip
+### MOC
+
+## Match on host
+### MOH
+
+## Micro Controller Unit
+### MCU
+
+## Management Engine
+### ME
+
+## Public key encryption
+
+also called asymmetric encryption, 是一种利用不同密钥进行加密解密的方法，该方法涉及到一对密钥，一个称为公开密钥（Public Key，简称公钥），另一个称为私有密钥（Private Key，简称私钥），使用公钥加密的密文可使用私钥进行解密，反之亦然。公钥可以被所有人获知，然而私钥只有生成密钥的个人或机构知道。公私钥加密常被用于数字签名、数字证书、身份认证等领域。
+
+加密金鑰可以公開。
+
+*  可以達到不可否認性。
+
+*  金鑰分配及管理方便。
+
+– 公開金鑰系統的缺點：
+*  就是加/解密的速度緩慢。以最常用的公開金鑰密碼系統之一的 RSA 與秘密金鑰密碼系統之一的 DES 相比較，二者的運作速度相差將近一千倍。 
+
+Several approaches for public key encryption:
+* Diffie and Hellman (DH) Public-key Cryptosystem
+* RSA (Rivest, Shamir and Adleman’s Scheme) 
+
+See more in [wiki](https://en.wikipedia.org/wiki/Public-key_cryptography)
+
+## Secret key encryption
+秘密金鑰密碼系統(Secret Key Cryptosystem): 知道加密金鑰 即知道解密金鑰 ，反之亦然。又稱為對稱金鑰密碼系統(Symmetric Key Cryptosystem)，或單一金鑰密碼系統(One-Key Cryptosystem)。 
+
+Several approaches for secrete key encryption: 
+* DES-CBC
+* 3-DES [^1]
+* RC5
+* IDEA
+* CAST-128
+* Blowfish 
+
+## Secure Element
+### SE
+
+A Secure Element (SE) is a tamper-resistant platform (typically a one chip secure [MCU](#mcu)) capable of securely hosting applications and their confidential and cryptographic data (e.g. key management) in accordance with the rules and security requirements set forth by a set of well-identified trusted authorities. The standardization of SE mainly comes from EMV and Globalplatform.
+
+## Secure requirements
+
+## Trusted Execution Environment
+### TEE
+
+可信执行环境（Trusted Execution Environment）是一个运行在智能终端中但独立于智能终端开放操作系统的隔离运行环境，能够提供应用隔离运行、可信应用及其资源的完整性和保密性保护等功能。其所能提供的安全功能包括不限于：通过安全的初始化过程，TEE能够保证运行在其中的应用代码是完整和可信的；提供与REE相隔离的TEE安全服务，如可信用户界面（TUI）等；能够提供TEE环境下的数据和密钥等的安全存储；能够提供可靠的随机数产生器、密码服务接口等。
+
+根据不同的实现方式，TEE包括：ARM平台的基于Trustzone技术实现的TEE、Intel提出的基于SGX(Software Guard Extensions)沙箱技术实现的TEE等。
+
+## Trust service
+
+Trust service 作为设备安全基础，提供安全认证服务，负责对指纹比对结果等关键数据进行数字签名。 安全服务要求独立进行密钥生成及加解密，安全服务生成的公私钥用于签发安全服务证书并且用于数 字签名。要求在可信环境（如TEE）或者安全环境（如安全芯片）中运行。
+
+## Trust service provider (TSP)
+
+## 指纹认证唯一标识符
+
+指纹认证唯一标识符作为认证用户身份的唯一标识符，由 Device ID、Fingerprint ID和 User ID共同组成。
+
+## U2F
+
+i4R module support U2F with the behavior of providing the U2F Token with the fingerprint verified.
+
+See more U2F related information in [wiki](https://en.wikipedia.org/wiki/Universal_2nd_Factor)
+
+## User ID
+
+是指在操作系统的用户账户，用于标识使用同一台设备的不同用户。本方案中是指当前登录的操作系统用户账户，由操作系统提供，若操作系统不存在用户账户机制，则用户ID为空。可用于：若指纹ID在不同用户账户下可能重复，则需要结合用户ID保证唯一性；保证用户登录状态下，只能获取自己的绑定的卡号/账号。
+
+# References
+
+## Footnotes
+
+[^1]: DES 的明文與密文長度都是 64 bits，而金鑰長度是 56 bits。因此使用DES 加密時，必須將原文拆成每 8 bytes 一組，分別加密。但是由於DES 所使用的金鑰長度只有 56 bits，在目前硬體速度下已經不夠安全，因此有些人會使用 3-DES，將金鑰長度增加一倍
