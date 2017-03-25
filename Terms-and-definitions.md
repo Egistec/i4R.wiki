@@ -7,9 +7,11 @@
 
 ## Authenticator ID
 
-i4R authenticator module provide authenticator ID to ensure unique and integrity. Authenticator ID = sensor UUID + i4R KeyCode where sensor UUID is burn in in sensor FT stage and i4R KeyCode is burn in to mobule in the module test phase. 
+i4R authentication module provides unique and integrity ID for the authenticator and device.
 
-sensor UUID- only ensure unique
+Authenticator ID comes from the fingerprint sensor UUID built in in sensor testing stage and the i4R module KeyCode built in to module in module testing stage.  
+
+fingerprint sensor UUID- ensure unique
 i4R KeyCode- ensure unique, integrity
 
 ## Authentication service
