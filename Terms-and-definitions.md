@@ -48,7 +48,7 @@ Smart devices with internet connection and fingerprint authenticator like smart 
 
 ## Device ID
 
-是对设备信息进行逻辑运算后得到的特征字符串，是用于判断唯一设备的要素，代表该设备的唯一性标识。设备ID应保证准确性和稳定性，在降低冲突的同时尽量降低漂移，可以采取多个标识组合拼接形成设备的唯一性标识的方式。
+Unique ID for the device. It might be a combination of different device ID.
 
 The unique Device ID = Smart device unqiue ID + Authenticator ID 
 
@@ -115,7 +115,7 @@ The key for encryption is the same key for descryption. Also called as Symmetric
 
 Several approaches for secrete key encryption: 
 * DES-CBC
-* 3-DES [^1]
+* 3-DES
 * RC5
 * IDEA
 * CAST-128
@@ -131,9 +131,21 @@ A Secure Element (SE) is a tamper-resistant platform (typically a one chip secur
 ## Trusted Execution Environment
 ### TEE
 
-可信执行环境（Trusted Execution Environment）是一个运行在智能终端中但独立于智能终端开放操作系统的隔离运行环境，能够提供应用隔离运行、可信应用及其资源的完整性和保密性保护等功能。其所能提供的安全功能包括不限于：通过安全的初始化过程，TEE能够保证运行在其中的应用代码是完整和可信的；提供与REE相隔离的TEE安全服务，如可信用户界面（TUI）等；能够提供TEE环境下的数据和密钥等的安全存储；能够提供可靠的随机数产生器、密码服务接口等。
+Trusted Execution Environment is a isolated execution envrionment in smart device operating system providing
+* Isolated execution
+* Trusted integrity
+* Secure protection
 
-根据不同的实现方式，TEE包括：ARM平台的基于Trustzone技术实现的TEE、Intel提出的基于SGX(Software Guard Extensions)沙箱技术实现的TEE等。
+The secure functions of TEE include but not only: 
+* Secure boot
+* Trusted, integrity, secure application execution 
+* Isolated from REE
+* Trusted UI
+* Secure storage for private key
+* True random number generator
+* Encryption/ decryption service interface
+
+With different implementation, TEE includes: Trust-zone TEE in ARM platform, SGX (Software Guide Extensions) TEE.
 
 ## Trust service
 
@@ -156,9 +168,3 @@ See more U2F related information in [wiki](https://en.wikipedia.org/wiki/Univers
 ## User ID
 
 This is the user account in the operating system. Different users will have different IDs in the same device.  The login user ID might be derived by operating system user account. Finger ID in different User ID might be duplicate and so that the uniqueness comes from only the User ID with finger ID together. That is the way how card ID and user account of whole system.
-
-# References
-
-## Footnotes
-
-[^1]: DES 的明文與密文長度都是 64 bits，而金鑰長度是 56 bits。因此使用DES 加密時，必須將原文拆成每 8 bytes 一組，分別加密。但是由於DES 所使用的金鑰長度只有 56 bits，在目前硬體速度下已經不夠安全，因此有些人會使用 3-DES，將金鑰長度增加一倍
