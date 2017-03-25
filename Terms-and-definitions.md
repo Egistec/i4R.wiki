@@ -32,11 +32,15 @@ CDF is Microsoft companion device framework. i4R module support CDF with the beh
 
 ## Crypto
 
-一個完整的密碼系統亦應提供以下四種功能：
-– 秘密性(Secrecy)：防止非法的接收者求得本文。
-– 鑑定性(Authenticity)：確定資訊來源的合法性，亦即此資訊確實是由發送方所傳送。而非別人偽造，或利用以前的訊息來重送。
-– 完整性(Integrity)：確定資訊沒有被有意或無意的更改，及被部分取代、加入或刪除等。
-– 不可否認性(Non-repudiation)：發送方在事後，不可否認其傳送過之資訊。 
+A complete cryptostm provide the 4 
+
+1. Secrecy: to avoid illegal receiver to get the information.
+
+2. Authenticity: Ensure the legal of the information sender, that is, ensure the information is sent by the sender, not fake, or re-send of old information.
+
+3. Integrity: Ensure the information is not modified intentionally or no
+4. Non-repudiation: After sent the information, the sender can't deny the send of the information.
+
 
 ## Devices
 
