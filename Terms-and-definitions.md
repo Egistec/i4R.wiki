@@ -59,10 +59,10 @@ Smart devices with internet connection and fingerprint authenticator like smart 
 
 ## Device ID
 
-Unique ID for the device. It might be a combination of different device ID.
+Unique ID for the device. 
 
-The unique Device ID = Smart device unqiue ID + Authenticator ID 
-
+In the design of i4R authentication module, the unique Device ID comes from the combination of 
+Smart device unqiue ID and Authenticator ID.
 
 ## Digital Signature
 
