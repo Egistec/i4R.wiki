@@ -135,9 +135,9 @@ Trust service 作为设备安全基础，提供安全认证服务，负责对指
 
 ## Trust service provider (TSP)
 
-## 指纹认证唯一标识符
+## Fingerprint unique ID
 
-指纹认证唯一标识符作为认证用户身份的唯一标识符，由 Device ID、Fingerprint ID和 User ID共同组成。
+Fingerprint identification provides the uniqueness of the whole ecosystem. It is a combination of Device ID, Fingerprint ID, and User ID.
 
 ## U2F
 
@@ -147,7 +147,7 @@ See more U2F related information in [wiki](https://en.wikipedia.org/wiki/Univers
 
 ## User ID
 
-是指在操作系统的用户账户，用于标识使用同一台设备的不同用户。本方案中是指当前登录的操作系统用户账户，由操作系统提供，若操作系统不存在用户账户机制，则用户ID为空。可用于：若指纹ID在不同用户账户下可能重复，则需要结合用户ID保证唯一性；保证用户登录状态下，只能获取自己的绑定的卡号/账号。
+This is the user account in the operating system. Different users will have different IDs in the same device.  The login user ID might be derived by operating system user account. Finger ID in different User ID might be duplicate and so that the uniqueness comes from only the User ID with finger ID together. That is the way how card ID and user account of whole system.
 
 # References
 
