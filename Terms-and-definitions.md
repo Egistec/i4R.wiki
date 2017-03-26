@@ -64,8 +64,8 @@ Smart devices with internet connection and fingerprint authenticator like smart 
 Unique ID for the device. 
 
 ```
-In the design of i4R authentication module, the unique Device ID comes from the combination of 
-Smart device unqiue ID and Authenticator ID.
+In the design of i4R authentication module, the unique Device ID comes from 
+the combination of smart device unqiue ID and Authenticator ID.
 ```
 ## Digital Signature
 
@@ -103,7 +103,8 @@ Small size Flex circuit.
 See more in [wiki](https://en.wikipedia.org/wiki/Flexible_electronics)
 
 ```
-i4R FPCB module dimension as 39.6 mm x 15.0 mm provides flexible mechanical design for wearable, smart phone.  
+i4R FPCB module dimension as 39.6 mm x 15.0 mm provides flexible mechanical 
+design for wearable, smart phone.  
 ```
 
 ## Identification service
