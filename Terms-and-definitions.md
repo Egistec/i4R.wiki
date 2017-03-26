@@ -63,9 +63,10 @@ Smart devices with internet connection and fingerprint authenticator like smart 
 
 Unique ID for the device. 
 
+```
 In the design of i4R authentication module, the unique Device ID comes from the combination of 
 Smart device unqiue ID and Authenticator ID.
-
+```
 ## Digital Signature
 
 A method to ensure the truthiness and correctness of a information. A legal digital signature ensures the receivers with 3 information:
@@ -93,6 +94,17 @@ Capacity or optical IC or CMOS sensor to provide ways for capture raw fingerprin
 ### FT
 
 Fingerprint template is a encrypted, non-reverse-able and non-associative instance of the fingerprint raw materials. When a fingerprint enrolled, a fingerprint template and a unique [fingerprint ID](#fingerprint-id) are created.
+
+## Flexible Printed Circuit Board
+### FPCB
+
+Small size Flex circuit. 
+
+See more in [wiki](https://en.wikipedia.org/wiki/Flexible_electronics)
+
+```
+i4R FPCB module dimension as 39.6 mm x 15.0 mm provides flexible mechanical design for wearable, smart phone.  
+```
 
 ## Identification service
 
@@ -144,7 +156,7 @@ A Secure Element (SE) is a tamper-resistant platform (typically a one chip secur
 ## Trusted Execution Environment
 ### TEE
 
-Trusted Execution Environment is a isolated execution envrionment in smart device operating system providing
+Trusted Execution Environment is a isolated execution environment in smart device operating system providing
 * Isolated execution
 * Trusted integrity
 * Secure protection
