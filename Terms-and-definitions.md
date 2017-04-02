@@ -89,10 +89,19 @@ The unique ID for the fingerprint in a device. Even remove and enroll the finger
 ## False Rejection Rates
 ### FRR
 
+## Fingerprint Service
+## FPS
+
+Fingerprint service includes 
+* fingerprint image capture- image capturing from [FS](#fs) 
+* fingerprint image pre-processing- including finger on/off detection, fingerprint noise improvement/ reduction, fake fingerprint detection 
+* fingerprint matcher- fingerprint verification between captured image and [FT](#FT). 
+* [fingerprint template](#fingerprint-template) storing- the same as [FT](#FT).
+
 ## Fingerprint sensor
 ### FS
 
-Capacity or optical IC or CMOS sensor to provide ways for capture raw fingerprint materials. 
+Capacity or optical sensor to provide ways for capture raw fingerprint materials. 
 
 ## Fingerprint template
 ### FT
