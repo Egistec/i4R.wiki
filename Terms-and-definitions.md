@@ -101,7 +101,7 @@ Fingerprint service includes
 ## Fingerprint sensor
 ### FS
 
-Capacity or optical sensor to provide ways for capture raw fingerprint materials. 
+Capacity, optical,or thermal fingerprint sensor to provide ways for capture raw fingerprint materials. 
 
 ## Fingerprint template
 ### FT
