@@ -125,6 +125,8 @@ design for wearable, smart phone.
 ## Match on chip
 ### MOC
 
+Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. SE Matcher, MCU Matcher are two possible type.
+
 ## Match on host
 ### MOH
 
