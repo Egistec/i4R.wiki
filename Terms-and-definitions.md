@@ -125,13 +125,15 @@ design for wearable, smart phone.
 ## Match on chip
 ### MOC
 
-Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. SE Matcher, MCU Matcher are two possible type.
+Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. There are two type of MOC based on secure requirements: [SE Matcher](#se-matcher), [MCU Matcher](#mcu-matcher).
 
 ## Match on host
 ### MOH
 
 ## Micro Controller Unit
 ### MCU
+
+## MCU Matcher
 
 ## Management Engine
 ### ME
@@ -166,6 +168,8 @@ Several approaches for secrete key encryption:
 ### SE
 
 A Secure Element (SE) is a tamper-resistant platform (typically a one chip secure [MCU](#mcu)) capable of securely hosting applications and their confidential and cryptographic data (e.g. key management) in accordance with the rules and security requirements set forth by a set of well-identified trusted authorities. The standardization of SE mainly comes from EMV and Globalplatform.
+
+## SE Matcher
 
 ## Secure requirements
 
