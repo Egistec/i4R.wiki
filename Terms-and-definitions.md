@@ -127,8 +127,22 @@ design for wearable, smart phone.
 
 Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. There are two type of MOC based on secure requirements: [SE Matcher](#se-matcher), [MCU Matcher](#mcu-matcher).
 
+
+MOC | Matcher | Description
+---------|----------|---------
+ MCU | MCU Matcher | Matcher in MCU. i4R module provide MCU matcher
+ SE | SE Matcher | Matacher in SE. k4R module provides SE matcher
+
+
 ## Match on host
 ### MOH
+
+Match on host, or matcher on host, that is embeded the matcher in the external host so that the raw fingerprint image is read and transfer to external host matcher.
+
+MOH | Matcher | Description
+---------|----------|---------
+ REE | REE Matcher | Matcher in REE. ETU801
+ TEE | TEE Matcher | Matacher in TEE. ETU803
 
 ## Micro Controller Unit
 ### MCU
