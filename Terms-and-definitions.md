@@ -126,12 +126,12 @@ For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and co
 | BLE                            |             |      O      |     O     |                                                                                           |
 | APDU                           |      Y      |             |           |                                                                                           |
 
-| Legend        |                                          |
-| ------------- | ---------------------------------------- |
-| Y             | Supported                                |    
-| O             | Optionally Supported                     |    
-| D             | Supported, but Different Implementations |  
-|               | Not Supported                            |    
+| Legend |                                          |
+| ------ | ---------------------------------------- |
+| Y      | Supported                                |
+| O      | Optionally Supported                     |
+| D      | Supported, but Different Implementations |
+|        | Not Supported                            |
     
 ## Fingerprint Service
 ## FPS
@@ -172,10 +172,10 @@ design for wearable, smart phone.
 Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. There are two type of MOC based on secure requirements: [SE Matcher](#se-matcher), [MCU Matcher](#mcu-matcher).
 
 
-| MOC | Matcher     | Description                                    |
-| --- | ----------- | ---------------------------------------------- |
-| MCU | MCU Matcher | Matcher in MCU. i4R module provide MCU matcher |
-| SE  | SE Matcher  | Matacher in SE. k4R module provides SE matcher |
+| MOC | Matcher     | Description     | Product    |
+| --- | ----------- | --------------- | ---------- |
+| MCU | MCU Matcher | Matcher in MCU  | i4R module |
+| SE  | SE Matcher  | Matacher in SE  | k4R module |
 
 
 ## Match on host
@@ -183,10 +183,10 @@ Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU 
 
 Match on host, or matcher on host, that is embeded the matcher in the external host so that the raw fingerprint image is read and transfer to external host matcher.
 
-| MOH | Matcher     | Description             |
-| --- | ----------- | ----------------------- |
-| REE | REE Matcher | Matcher in REE. ETU801  |
-| TEE | TEE Matcher | Matacher in TEE. ETU803 |
+| MOH | Matcher     | Description      | Product                              |
+| --- | ----------- | ---------------- | ------------------------------------ |
+| REE | REE Matcher | Matcher in REE   | ETU801  Egistec Android FP SDK (REE) |
+| TEE | TEE Matcher | Matcher in TEE   | ETU803, Egistec Android FP SDK (TEE) |
 
 ## Micro Controller Unit
 ### MCU
