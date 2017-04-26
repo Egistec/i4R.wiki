@@ -95,50 +95,57 @@ FIDO is short name of The FIDO ("Fast IDentity Online") Alliance to address the 
 
 For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and comparision of the 3 protocols are as below.
 
-|  **Use Cases** | **UAF 1.1** | **U2F 1.1** | **FIDO2** | **Comments** |
-|  ------ | :------: | :------: | :------: | :------: |
-|  First Factor | Y |  | O |  |
-|  Second Factor | Y | Y | O |  |
-|  Bound | Y | Y | Y |  |
-|  Roaming | Y | Y | Y |  |
-|  Transaction Display | Y |  | O |  |
-|  Biometrics | Y | O | O | FIDO 2.0 requires UVM extension for biometrics(?) |
-|  User Verification Index | O |  | O | Reduces "friendly-fraud" by enforcing which biometric index (i.e. finger) will be allowed |
-|  Geolocation |  |  | O |  |
-|  EMV UVC |  |  | O |  |
-|  **Metadata** |  |  |  |  |
-|  Metadata Support | O | O | O |  |
-|  MDS Support | O | O | O |  |
-|  **Attestation Formats** |  |  |  |  |
-|  UAF TLV Attestation | Y |  |  |  |
-|  U2F Attestation |  | Y | O |  |
-|  Android Attestation | O |  | O |  |
-|  TPM Attestation |  |  | O |  |
-|  SafteyNet Attestation | O |  | O |  |
-|  Packed Attestation |  |  | O |  |
-|  ECDAA | O |  | O |  |
-|  **Signature Formats** |  |  |  |  |
-|  UAF | Y |  |  |  |
-|  U2F |  | Y | O |  |
-|  WebAuthn |  |  | Y |  |
-|  **Client APIs** |  |  |  |  |
-|  Android | Y |  |  |  |
-|  iOS | Y |  |  |  |
-|  Browser / JavaScript | D | D | D |  |
-|  "Generic" Syntax-Free Platform |  |  | Y |  |
-|  **Authenticator Interfaces** |  |  |  |  |
-|  Android | Y |  |  |  |
-|  iOS | Y |  |  |  |
-|  Windows | Y |  |  |  |
-|  APDU |  | Y |  |  |
-|  CTAP |  | Y | Y |  |
-|  **Transports** |  |  |  |  |
-|  USB |  | O | O |  |
-|  NFC |  | O | O |  |
-|  BLE |  | O | O |  |
-|  APDU | Y |  |  |  |
-|  **Server Protocols** |  |  |  |  |
+| **Use Cases**                  | **UAF 1.1** | **U2F 1.1** | **FIDO2** |                                       **Comments**                                        |
+| ------------------------------ | :---------: | :---------: | :-------: | :---------------------------------------------------------------------------------------: |
+| First Factor                   |      Y      |             |     O     |                                                                                           |
+| Second Factor                  |      Y      |      Y      |     O     |                                                                                           |
+| Bound                          |      Y      |      Y      |     Y     |                                                                                           |
+| Roaming                        |      Y      |      Y      |     Y     |                                                                                           |
+| Transaction Display            |      Y      |             |     O     |                                                                                           |
+| Biometrics                     |      Y      |      O      |     O     |                     FIDO 2.0 requires UVM extension for biometrics(?)                     |
+| User Verification Index        |      O      |             |     O     | Reduces "friendly-fraud" by enforcing which biometric index (i.e. finger) will be allowed |
+| Geolocation                    |             |             |     O     |                                                                                           |
+| EMV UVC                        |             |             |     O     |                                                                                           |
+| **Metadata**                   |             |             |           |                                                                                           |
+| Metadata Support               |      O      |      O      |     O     |                                                                                           |
+| MDS Support                    |      O      |      O      |     O     |                                                                                           |
+| **Attestation Formats**        |             |             |           |                                                                                           |
+| UAF TLV Attestation            |      Y      |             |           |                                                                                           |
+| U2F Attestation                |             |      Y      |     O     |                                                                                           |
+| Android Attestation            |      O      |             |     O     |                                                                                           |
+| TPM Attestation                |             |             |     O     |                                                                                           |
+| SafteyNet Attestation          |      O      |             |     O     |                                                                                           |
+| Packed Attestation             |             |             |     O     |                                                                                           |
+| ECDAA                          |      O      |             |     O     |                                                                                           |
+| **Signature Formats**          |             |             |           |                                                                                           |
+| UAF                            |      Y      |             |           |                                                                                           |
+| U2F                            |             |      Y      |     O     |                                                                                           |
+| WebAuthn                       |             |             |     Y     |                                                                                           |
+| **Client APIs**                |             |             |           |                                                                                           |
+| Android                        |      Y      |             |           |                                                                                           |
+| iOS                            |      Y      |             |           |                                                                                           |
+| Browser / JavaScript           |      D      |      D      |     D     |                                                                                           |
+| "Generic" Syntax-Free Platform |             |             |     Y     |                                                                                           |
+| **Authenticator Interfaces**   |             |             |           |                                                                                           |
+| Android                        |      Y      |             |           |                                                                                           |
+| iOS                            |      Y      |             |           |                                                                                           |
+| Windows                        |      Y      |             |           |                                                                                           |
+| APDU                           |             |      Y      |           |                                                                                           |
+| CTAP                           |             |      Y      |     Y     |                                                                                           |
+| **Transports**                 |             |             |           |                                                                                           |
+| USB                            |             |      O      |     O     |                                                                                           |
+| NFC                            |             |      O      |     O     |                                                                                           |
+| BLE                            |             |      O      |     O     |                                                                                           |
+| APDU                           |      Y      |             |           |                                                                                           |
+| **Server Protocols**           |             |             |           |                                                                                           |
 
+| Legend        |                                          |     |     |
+| ------------- | ---------------------------------------- | --- | --- |
+| Y             | Supported                                |     |     |
+| O             | Optionally Supported                     |     |     |
+| D             | Supported, but Different Implementations |     |     |
+|               | Not Supported                            |     |     |
+    
 ## Fingerprint Service
 ## FPS
 
@@ -178,10 +185,10 @@ design for wearable, smart phone.
 Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. There are two type of MOC based on secure requirements: [SE Matcher](#se-matcher), [MCU Matcher](#mcu-matcher).
 
 
-MOC | Matcher | Description
----------|----------|---------
- MCU | MCU Matcher | Matcher in MCU. i4R module provide MCU matcher
- SE | SE Matcher | Matacher in SE. k4R module provides SE matcher
+| MOC | Matcher     | Description                                    |
+| --- | ----------- | ---------------------------------------------- |
+| MCU | MCU Matcher | Matcher in MCU. i4R module provide MCU matcher |
+| SE  | SE Matcher  | Matacher in SE. k4R module provides SE matcher |
 
 
 ## Match on host
@@ -189,10 +196,10 @@ MOC | Matcher | Description
 
 Match on host, or matcher on host, that is embeded the matcher in the external host so that the raw fingerprint image is read and transfer to external host matcher.
 
-MOH | Matcher | Description
----------|----------|---------
- REE | REE Matcher | Matcher in REE. ETU801
- TEE | TEE Matcher | Matacher in TEE. ETU803
+| MOH | Matcher     | Description             |
+| --- | ----------- | ----------------------- |
+| REE | REE Matcher | Matcher in REE. ETU801  |
+| TEE | TEE Matcher | Matacher in TEE. ETU803 |
 
 ## Micro Controller Unit
 ### MCU
