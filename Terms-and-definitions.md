@@ -91,9 +91,9 @@ The unique ID for the fingerprint in a device. Even remove and enroll the finger
 
 ## FIDO
 
-FIDO is short name of The FIDO ("Fast IDentity Online") Alliance to address the lack of interoperability among strong authentication devices and the problems users face creating and remembering multiple usernames and passwords. See more in [FIDO wiki](https://en.wikipedia.org/wiki/FIDO_Alliance). 
+FIDO is short name of The FIDO ("Fast IDentity Online") Alliance to address the lack of interoperability among strong authentication devices and the problems users face creating and remembering multiple user names and passwords. See more in [FIDO wiki](https://en.wikipedia.org/wiki/FIDO_Alliance). 
 
-For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and comparision of the 3 protocols are as below.
+For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and comparison of the 3 protocols are as below.
 
 | **Use Cases**                  | **UAF 1.1** | **U2F 1.1** | **FIDO2** |                                       **Comments**                                        |
 | ------------------------------ | :---------: | :---------: | :-------: | :---------------------------------------------------------------------------------------: |
@@ -109,18 +109,6 @@ For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and co
 | **Metadata**                   |             |             |           |                                                                                           |
 | Metadata Support               |      O      |      O      |     O     |                                                                                           |
 | MDS Support                    |      O      |      O      |     O     |                                                                                           |
-| **Attestation Formats**        |             |             |           |                                                                                           |
-| UAF TLV Attestation            |      Y      |             |           |                                                                                           |
-| U2F Attestation                |             |      Y      |     O     |                                                                                           |
-| Android Attestation            |      O      |             |     O     |                                                                                           |
-| TPM Attestation                |             |             |     O     |                                                                                           |
-| SafteyNet Attestation          |      O      |             |     O     |                                                                                           |
-| Packed Attestation             |             |             |     O     |                                                                                           |
-| ECDAA                          |      O      |             |     O     |                                                                                           |
-| **Signature Formats**          |             |             |           |                                                                                           |
-| UAF                            |      Y      |             |           |                                                                                           |
-| U2F                            |             |      Y      |     O     |                                                                                           |
-| WebAuthn                       |             |             |     Y     |                                                                                           |
 | **Client APIs**                |             |             |           |                                                                                           |
 | Android                        |      Y      |             |           |                                                                                           |
 | iOS                            |      Y      |             |           |                                                                                           |
@@ -137,7 +125,6 @@ For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and co
 | NFC                            |             |      O      |     O     |                                                                                           |
 | BLE                            |             |      O      |     O     |                                                                                           |
 | APDU                           |      Y      |             |           |                                                                                           |
-| **Server Protocols**           |             |             |           |                                                                                           |
 
 | Legend        |                                          |
 | ------------- | ---------------------------------------- |
