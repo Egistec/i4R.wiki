@@ -139,12 +139,12 @@ For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and co
 | APDU                           |      Y      |             |           |                                                                                           |
 | **Server Protocols**           |             |             |           |                                                                                           |
 
-| Legend        |                                          |     |     |
-| ------------- | ---------------------------------------- | --- | --- |
-| Y             | Supported                                |     |     |
-| O             | Optionally Supported                     |     |     |
-| D             | Supported, but Different Implementations |     |     |
-|               | Not Supported                            |     |     |
+| Legend        |                                          |
+| ------------- | ---------------------------------------- |
+| Y             | Supported                                |    
+| O             | Optionally Supported                     |    
+| D             | Supported, but Different Implementations |  
+|               | Not Supported                            |    
     
 ## Fingerprint Service
 ## FPS
