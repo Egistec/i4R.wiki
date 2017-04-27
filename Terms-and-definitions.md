@@ -5,22 +5,24 @@
 
 ## Authentication
 
-Authentication is a process in which the credentials provided are compared to those on file in a database of authorized users’ information on a local operating system or within an authentication server. If the credentials match, the process is completed and the user is granted authorization for access.
+Authentication is a process in which the [credentials](#credentials) provided are compared to those on file in a database of authorized users’ information on a local operating system or within an authentication server. If the [credentials](#credentials) match, the process is completed and the user is granted authorization for access.
 
 An authentication factor is a category of credential used for identity verification. The three most common categories are often described as something you know (the knowledge factor), something you have (the possession factor) and something you are (the inherence factor).
 
 **Authentication factors**
 
-* Knowledge factors -- a category of authentication credentials consisting of information that the user possesses, such as a personal identification number (PIN), a user name, a password or the answer to a secret question.
+* Knowledge factors -- a category of authentication [credentials](#credentials) consisting of information that the user possesses, such as a personal identification number (PIN), a user name, a password or the answer to a secret question.
 
-* Possession factors -- a category of credentials based on items that the user has with them, typically a hardware device such as a security token or a mobile phone used in conjunction with a software token.
-* Inherence factors -- a category of user authentication credentials consisting of elements that are integral to the individual in question, in the form of biometric data.
+* Possession factors -- a category of [credentials](#credentials) based on items that the user has with them, typically a hardware device such as a security token or a mobile phone used in conjunction with a software token.
+* Inherence factors -- a category of user authentication [credentials](#credentials) consisting of elements that are integral to the individual in question, in the form of biometric data.
 User location and current time are sometimes considered the fourth factor and fifth factor for authentication. The ubiquity of smartphones can help ease the burdens of multifactor authentication for users.  Most smartphones are equipped with GPS, enabling reasonable surety confirmation of the login location. Lower surety measures include the MAC address of the login point or physical presence verifications through cards and other possession factor elements.
 
 **User authentication vs. machine authentication**
+
 User authentication occurs within most human-to-computer interactions other than guest accounts, automatically logged-in accounts and kiosk computer systems. Generally, a user has to enter or choose an ID and provide their password to begin using a system. User authentication authorizes human-to-machine interactions in operating systems and applications as well as both wired and wireless networks to enable access to networked and Internet-connected systems, applications and resources.
 
-Machine authentication can be carried out with machine credentials much like a users’ ID and password only submitted by the device in question. They can also use digital certificates issued and verified by a Certificate Authority (CA) as part of a public key infrastructure to prove identification while exchanging information over the Internet, like a type of digital password.
+Machine authentication can be carried out with machine [credentials](#credentials) much like a users’ ID and password only submitted by the device in question. They can also use digital certificates issued and verified by a Certificate Authority (CA) as part of a public key infrastructure to prove identification while exchanging information over the Internet, like a type of digital password.
+
 
 See more in [Authentication wiki](https://en.wikipedia.org/wiki/Authentication).
 
@@ -64,6 +66,11 @@ In [cryptography](#cryptography), a public key certificate, also known as a digi
 
 The format for public key certificates is defined by X.509. Because X.509 is very general, the format is further constrained by profiles defined for certain use cases, such as Public Key Infrastructure (X.509) as defined in RFC 5280.
 
+| Crenentials vs. Certificates  | Private key | Public key |
+| ----------------------------- | ----------- | ---------- |
+| [Credentials](#credentials)   | Y           | Y          |
+| [Certificates](#certificates) |             | Y          |
+
 See more in [wiki](https://en.wikipedia.org/wiki/Public_key_certificate)
 
 ## Certificate Authority
@@ -74,6 +81,12 @@ Certificate Authority (CA) is the authority to issue and manage the digital cert
 ## CPU Central Processing Unit
 ### CPU
 
+## Credentials
+
+| Crenentials vs. Certificates  | Private key | Public key |
+| ----------------------------- | ----------- | ---------- |
+| [Credentials](#credentials)   | Y           | Y          |
+| [Certificates](#certificates) |             | Y          |
 
 ## Crypto
 ### Cryptography
@@ -121,7 +134,7 @@ The unique ID for the fingerprint in a device. Even remove and enroll the finger
 
 ## FIDO
 
-FIDO is short name of The FIDO ("Fast IDentity Online") Alliance to address the lack of interoperability among strong authentication devices and the problems users face creating and remembering multiple user names and passwords. See more in [FIDO wiki](https://en.wikipedia.org/wiki/FIDO_Alliance). 
+FIDO is short name of The FIDO ("Fast IDentity Online") Alliance to address the lack of interoperability among [strong authentication](#strong-authentication) devices and the problems users face creating and remembering multiple user names and passwords. See more in [FIDO wiki](https://en.wikipedia.org/wiki/FIDO_Alliance). 
 
 For FIDO, there are 3 protocols: UAF 1.1, U2F 1.1 and FIDO2. The features and comparison of the 3 protocols are as below.
 
@@ -202,10 +215,10 @@ design for wearable, smart phone.
 Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. There are two type of MOC based on secure requirements: [SE Matcher](#se-matcher), [MCU Matcher](#mcu-matcher).
 
 
-| MOC | Matcher     | Description     | Product    |
-| --- | ----------- | --------------- | ---------- |
-| MCU | MCU Matcher | Matcher in MCU  | i4R module |
-| SE  | SE Matcher  | Matcher in SE   | k4R module |
+| MOC | Matcher     | Description    | Product    |
+| --- | ----------- | -------------- | ---------- |
+| MCU | MCU Matcher | Matcher in MCU | i4R module |
+| SE  | SE Matcher  | Matcher in SE  | k4R module |
 
 
 ## Match on host
@@ -213,10 +226,10 @@ Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU 
 
 Match on host, or matcher on host, that is embedded the matcher in the external host so that the raw fingerprint image is read and transfer to external host matcher. Two type of MOH based on secure requirements: [TEE Matcher](#tee-matcher), [REE Matcher](#ree-matcher).
 
-| MOH | Matcher     | Description      | Product                                |
-| --- | ----------- | ---------------- | -------------------------------------- |
-| REE | REE Matcher | Matcher in REE   | ETU801, Egistec Android FP & SDK (REE) |
-| TEE | TEE Matcher | Matcher in TEE   | ETU803, Egistec Android FP & SDK (TEE) |
+| MOH | Matcher     | Description    | Product                                |
+| --- | ----------- | -------------- | -------------------------------------- |
+| REE | REE Matcher | Matcher in REE | ETU801, Egistec Android FP & SDK (REE) |
+| TEE | TEE Matcher | Matcher in TEE | ETU803, Egistec Android FP & SDK (TEE) |
 
 ## Micro Controller Unit
 ### MCU
