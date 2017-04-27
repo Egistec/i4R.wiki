@@ -116,8 +116,8 @@ Smart devices with internet connection and fingerprint authenticator like smart 
  ID for the device, it, might comes from the MAC address network adapter or bluetooth.
 
 ```
-In the practical design of i4R authentication module, the robust unique Device ID comes from 
-the combination of smart device unqiue ID and Authenticator ID.
+In the practical design of i4R authentication module, the robust unique Device ID 
+comes from the combination of smart device ID and Authenticator ID.
 ```
 ## Digital Signature
 
