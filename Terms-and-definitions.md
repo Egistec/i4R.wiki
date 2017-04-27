@@ -7,7 +7,7 @@
 
 Authentication is a process in which the [credentials](#credentials) provided are compared to those on file in a database of authorized users’ information on a local operating system or within an authentication server. If the [credentials](#credentials) match, the process is completed and the user is granted authorization for access.
 
-An authentication factor is a category of credential used for identity verification. The three most common categories are often described as something you know (the knowledge factor), something you have (the possession factor) and something you are (the inherence factor).
+An authentication factor is a category of credential used for identity verification. The three most common categories are often described as **something you know** (the knowledge factor), **something you have** (the possession factor) and **something you are** (the inherence factor).
 
 **Authentication factors**
 
