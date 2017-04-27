@@ -66,6 +66,8 @@ In [cryptography](#cryptography), a public key certificate, also known as a digi
 
 The format for public key certificates is defined by X.509. Because X.509 is very general, the format is further constrained by profiles defined for certain use cases, such as Public Key Infrastructure (X.509) as defined in RFC 5280.
 
+Certificates are public documents you give to everyone, like business cards. They're a way to reliably link your identity information (your name and email address, or your web server's fully-qualified domain name) to your public key.
+
 | Crenentials vs. Certificates  | Private key | Public key |
 | ----------------------------- | ----------- | ---------- |
 | [Credentials](#credentials)   | Y           | Y          |
@@ -82,6 +84,9 @@ Certificate Authority (CA) is the authority to issue and manage the digital cert
 ### CPU
 
 ## Credentials
+
+Unlike plain [certificate](#Certificates), credentials (often packaged as PKCS#12 files: .p12, .pfx) also include the private key that forms a matched set with the public key in the certificate.
+
 
 | Crenentials vs. Certificates  | Private key | Public key |
 | ----------------------------- | ----------- | ---------- |
@@ -102,16 +107,16 @@ A complete Cryptosystem provide the 4 assurance.
 * Non-repudiation: After sent the information, the sender can't deny the send of the information.
 
 
-## Devices
+## Device
 
 Smart devices with internet connection and fingerprint authenticator like smart phones, notebooks, tablets or embedded devices.
 
 ## Device ID
 
-Unique ID for the device. 
+ ID for the device, it, might comes from the MAC address network adapter or bluetooth.
 
 ```
-In the design of i4R authentication module, the unique Device ID comes from 
+In the practical design of i4R authentication module, the robust unique Device ID comes from 
 the combination of smart device unqiue ID and Authenticator ID.
 ```
 ## Digital Signature
@@ -320,7 +325,7 @@ Service provider of [Trust service](#trust-service)
 
 ## Fingerprint unique ID
 
-Fingerprint unique ID provides the uniqueness of the whole ecosystem. It is a combination of Device ID, Fingerprint ID, and User ID.
+Fingerprint unique ID provides the uniqueness ID of the whole ecosystem. It is a combination of Device ID, Fingerprint ID, and User ID.
 
 ## U2F
 
@@ -330,4 +335,6 @@ See more U2F related information in [wiki](https://en.wikipedia.org/wiki/Univers
 
 ## User ID
 
-This is the user account in the operating system. Different users will have different IDs in the same device.  The login user ID might be derived by operating system user account. Finger ID in different User ID might be duplicate and so that the uniqueness comes from only the User ID with finger ID together. That is the way how card ID and user account of whole system.
+This is the user account in the operating system. Different users will have different IDs in the same device.  The login user ID might be derived by operating system user account. [Fingerprint ID](#fingerprint-id) in different User ID might be duplicate and so that the uniqueness comes from only the User ID with [fingerprint ID](#fingerprint-id) together. 
+
+That is the uniqueness ID of the whole ecosystem will depend the combination of [Device ID](#device-id), [Authenticator ID](#authenticator-id), [fingerprint ID](#fingerprint-id), and User ID.
