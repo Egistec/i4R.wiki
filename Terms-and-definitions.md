@@ -3,16 +3,46 @@
 ## Application Processor
 ### AP
 
+## Authentication
+
+Authentication is a process in which the credentials provided are compared to those on file in a database of authorized users’ information on a local operating system or within an authentication server. If the credentials match, the process is completed and the user is granted authorization for access.
+
+An authentication factor is a category of credential used for identity verification. The three most common categories are often described as something you know (the knowledge factor), something you have (the possession factor) and something you are (the inherence factor).
+
+**Authentication factors**
+
+* Knowledge factors -- a category of authentication credentials consisting of information that the user possesses, such as a personal identification number (PIN), a user name, a password or the answer to a secret question.
+
+* Possession factors -- a category of credentials based on items that the user has with them, typically a hardware device such as a security token or a mobile phone used in conjunction with a software token.
+* Inherence factors -- a category of user authentication credentials consisting of elements that are integral to the individual in question, in the form of biometric data.
+User location and current time are sometimes considered the fourth factor and fifth factor for authentication. The ubiquity of smartphones can help ease the burdens of multifactor authentication for users.  Most smartphones are equipped with GPS, enabling reasonable surety confirmation of the login location. Lower surety measures include the MAC address of the login point or physical presence verifications through cards and other possession factor elements.
+
+**User authentication vs. machine authentication**
+User authentication occurs within most human-to-computer interactions other than guest accounts, automatically logged-in accounts and kiosk computer systems. Generally, a user has to enter or choose an ID and provide their password to begin using a system. User authentication authorizes human-to-machine interactions in operating systems and applications as well as both wired and wireless networks to enable access to networked and Internet-connected systems, applications and resources.
+
+Machine authentication can be carried out with machine credentials much like a users’ ID and password only submitted by the device in question. They can also use digital certificates issued and verified by a Certificate Authority (CA) as part of a public key infrastructure to prove identification while exchanging information over the Internet, like a type of digital password.
+
+See more in [Authentication wiki](https://en.wikipedia.org/wiki/Authentication).
+
 ## Authenticator
+
+Authenticator is a physical device providing [authentication](#authentication) functionality.
 
 ## Authenticator ID
 
-i4R authentication module provides unique and integrity ID for the authenticator and device.
+An authenticator use the authenticator ID to ensure the physical device uniqueness and integrity.
 
-Authenticator ID comes from the fingerprint sensor UUID built in in sensor testing stage and the i4R module KeyCode built in to module in module testing stage.  
+```
+i4R authentication module provides unique and integrity ID for the 
+authenticator and device.
+
+Authenticator ID comes from the fingerprint sensor UUID built in in 
+sensor testing stage and the i4R module KeyCode built in to module 
+in module testing stage.  
 
 fingerprint sensor UUID- ensure unique
 i4R KeyCode- ensure unique, integrity
+```
 
 ## Authentication service
 
@@ -175,18 +205,18 @@ Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU 
 | MOC | Matcher     | Description     | Product    |
 | --- | ----------- | --------------- | ---------- |
 | MCU | MCU Matcher | Matcher in MCU  | i4R module |
-| SE  | SE Matcher  | Matacher in SE  | k4R module |
+| SE  | SE Matcher  | Matcher in SE   | k4R module |
 
 
 ## Match on host
 ### MOH
 
-Match on host, or matcher on host, that is embeded the matcher in the external host so that the raw fingerprint image is read and transfer to external host matcher.
+Match on host, or matcher on host, that is embedded the matcher in the external host so that the raw fingerprint image is read and transfer to external host matcher. Two type of MOH based on secure requirements: [TEE Matcher](#tee-matcher), [REE Matcher](#ree-matcher).
 
-| MOH | Matcher     | Description      | Product                              |
-| --- | ----------- | ---------------- | ------------------------------------ |
-| REE | REE Matcher | Matcher in REE   | ETU801  Egistec Android FP SDK (REE) |
-| TEE | TEE Matcher | Matcher in TEE   | ETU803, Egistec Android FP SDK (TEE) |
+| MOH | Matcher     | Description      | Product                                |
+| --- | ----------- | ---------------- | -------------------------------------- |
+| REE | REE Matcher | Matcher in REE   | ETU801, Egistec Android FP & SDK (REE) |
+| TEE | TEE Matcher | Matcher in TEE   | ETU803, Egistec Android FP & SDK (TEE) |
 
 ## Micro Controller Unit
 ### MCU
@@ -195,6 +225,11 @@ Match on host, or matcher on host, that is embeded the matcher in the external h
 
 ## Management Engine
 ### ME
+
+## Multi factor authentication
+### MFA
+
+See more in [Strong Authentication](#strong-authentication)
 
 ## Public key encryption
 
@@ -210,6 +245,8 @@ Several approaches for public key encryption:
 * RSA (Rivest, Shamir and Adleman’s Scheme) 
 
 See more in [wiki](https://en.wikipedia.org/wiki/Public-key_cryptography)
+
+## REE Matcher
 
 ## Secret key encryption
 The key for encryption is the same key for descryption. Also called as Symmetric Key Cryptosystem or One-Key Cryptosystem.
@@ -231,6 +268,14 @@ A Secure Element (SE) is a tamper-resistant platform (typically a one chip secur
 
 ## Secure requirements
 
+## Strong Authentication
+
+Strong authentication is often used to refer to two factor authentication (2FA) or multifactor authentication (MFA). That usage probably came about because MFA is a widely-applied approach to strengthen authentication. In cryptography, strong authentication is defined as a system involving multiple challenge/ response answers. Because such a system involves multiple instances from a single factor (the knowledge factor), it is an example of single-factor authentication (SFA), regardless of its strength.
+
+Although strong authentication is not necessarily multifactor, multifactor authentication processes have become commonplace for system logins and transactions within systems with high security requirements.
+
+Two factor (2FA) and three factor authentication (3FA) are becoming common; four factor (4FA) and even five factor (5FA) authentication systems are used in some high-security installations. The use of multiple factors increases security due to the unlikelihood that an attacker could access all of the elements required for authentication. Each additional factor increases the security of the system and decreases the likelihood that it could be breached.
+
 ## Trusted Execution Environment
 ### TEE
 
@@ -249,6 +294,8 @@ The secure functions of TEE include but not only:
 * Encryption/ decryption service interface
 
 With different implementation, TEE includes: Trust-zone TEE in ARM platform, SGX (Software Guide Extensions) TEE.
+
+## TEE Matcher
 
 ## Trust service
 
