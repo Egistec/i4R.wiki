@@ -222,8 +222,8 @@ Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU 
 
 | MOC | Matcher     | Description    | Product    |
 | --- | ----------- | -------------- | ---------- |
-| MCU | MCU Matcher | Matcher in MCU | i4R module |
-| SE  | SE Matcher  | Matcher in SE  | k4R module |
+| MCU | MCU Matcher | Matcher in MCU | i4R with SE enabled|
+| SE  | SE Matcher  | Matcher in SE  | i4R with SE disabled, k4R module |
 
 
 ## Match on host
