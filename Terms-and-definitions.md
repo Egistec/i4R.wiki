@@ -130,12 +130,23 @@ A method to ensure the truthiness and correctness of a information. A legal digi
 ## False Acceptance Rate
 ### FAR
 
+The probability that the system incorrectly matches the input pattern to a non-matching template in the database. It measures the percent of invalid inputs that are incorrectly accepted.
+
+From different application, FAR, FRR are required as below
+
+| Biometric Performance Levels     | FRR      | FAR         |
+| -------------------------------- | -------- | ----------- |
+| FIDO biometric requirement       | FRR < 3% | FAR < 1:10K |
+| Union bank biometric requirement | FRR < 3% | FAR < 1:50K |
+
 ## Fingerprint ID
 
 The unique ID for the fingerprint in a device. Even remove and enroll the fingerprint will not have the same fignerprint ID. The fingerprint ID is the result of the process of fingerprint matching from the verifying fingerprint and stored fingerprint templates. If matched, then return the fingerprint template ID.
 
 ## False Rejection Rates
 ### FRR
+
+The probability that the system fails to detect a match between the input pattern and a matching template in the database. It measures the percent of valid inputs that are incorrectly rejected.
 
 ## FIDO
 
@@ -220,9 +231,9 @@ design for wearable, smart phone.
 Match on chip, MOC, or matcher on chip, that is embedded the matcher in the MCU or SE so that the matcher can standalone working on the chip. There are two type of MOC based on secure requirements: [SE Matcher](#se-matcher), [MCU Matcher](#mcu-matcher).
 
 
-| MOC | Matcher     | Description    | Product    |
-| --- | ----------- | -------------- | ---------- |
-| MCU | MCU Matcher | Matcher in MCU | i4R with SE disabled|
+| MOC | Matcher     | Description    | Product                         |
+| --- | ----------- | -------------- | ------------------------------- |
+| MCU | MCU Matcher | Matcher in MCU | i4R with SE disabled            |
 | SE  | SE Matcher  | Matcher in SE  | i4R with SE enabled, k4R module |
 
 
