@@ -11,10 +11,10 @@ An authentication factor is a category of credential used for identity verificat
 
 **Authentication factors**
 
-* Knowledge factors -- a category of authentication [credentials](#credentials) consisting of information that the user possesses, such as a personal identification number (PIN), a user name, a password or the answer to a secret question.
+* **something you know** -- a category of authentication [credentials](#credentials) consisting of information that the user possesses, such as a personal identification number (PIN), a user name, a password or the answer to a secret question.
 
-* Possession factors -- a category of [credentials](#credentials) based on items that the user has with them, typically a hardware device such as a security token or a mobile phone used in conjunction with a software token.
-* Inherence factors -- a category of user authentication [credentials](#credentials) consisting of elements that are integral to the individual in question, in the form of biometric data.
+* **something you have** -- a category of [credentials](#credentials) based on items that the user has with them, typically a hardware device such as a security token or a mobile phone used in conjunction with a software token.
+* **something you are** -- a category of user authentication [credentials](#credentials) consisting of elements that are integral to the individual in question, in the form of biometric data.
 User location and current time are sometimes considered the fourth factor and fifth factor for authentication. The ubiquity of smartphones can help ease the burdens of multifactor authentication for users.  Most smartphones are equipped with GPS, enabling reasonable surety confirmation of the login location. Lower surety measures include the MAC address of the login point or physical presence verifications through cards and other possession factor elements.
 
 **User authentication vs. machine authentication**
