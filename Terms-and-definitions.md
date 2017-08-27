@@ -68,7 +68,7 @@ The format for public key certificates is defined by X.509. Because X.509 is ver
 
 Certificates are public documents you give to everyone, like business cards. They're a way to reliably link your identity information (your name and email address, or your web server's fully-qualified domain name) to your public key.
 
-| Crenentials vs. Certificates  | Private key | Public key |
+| Credentials vs. Certificates  | Private key | Public key |
 | ----------------------------- | ----------- | ---------- |
 | [Credentials](#credentials)   | Y           | Y          |
 | [Certificates](#certificates) |             | Y          |
@@ -88,7 +88,7 @@ Certificate Authority (CA) is the authority to issue and manage the digital cert
 Unlike plain [certificate](#Certificates), credentials (often packaged as PKCS#12 files: .p12, .pfx) also include the private key that forms a matched set with the public key in the certificate.
 
 
-| Crenentials vs. Certificates  | Private key | Public key |
+| Credentials vs. Certificates  | Private key | Public key |
 | ----------------------------- | ----------- | ---------- |
 | [Credentials](#credentials)   | Y           | Y          |
 | [Certificates](#certificates) |             | Y          |
